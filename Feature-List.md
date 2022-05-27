@@ -12,10 +12,10 @@
 * Logged in users will be able to create albums
 * Users will be able to see all pictures in an album
 * Logged in users will be able to edit their albums:
-  ** privacy
-  ** title
-  ** description
-  ** move photos in or out of albums
+  >* privacy
+  >* title
+  >* description
+  >* move photos in or out of albums
 ##Comments
 * Logged in users will be able to create comments on pictures
 * Logged in users will be able to see and reply to comments
