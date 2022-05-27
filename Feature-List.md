@@ -3,9 +3,9 @@
 * Logged in users will be able to upload pictures
 * Users will be able to see pictures on the explore page
 * Logged in users will be able to edit their uploaded pictures:
-  > privacy
-  > album
-  > title
+  >* privacy
+  >* album
+  >* title
 * Logged in users will be able to delete their pictures
 
 ## Albums
