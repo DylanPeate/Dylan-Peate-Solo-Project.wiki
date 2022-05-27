@@ -1,4 +1,6 @@
 # Features:
+## Home Page:
+* Users will be able to signup/login on the home page
 ## Photos:
 * Logged in users will be able to upload pictures
 * Users will be able to see pictures on the explore page
